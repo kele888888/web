@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 96" role="img" aria-label="远程协助">
+  <defs>
+    <linearGradient id="g4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffb066"/>
+      <stop offset="1" stop-color="#f26a0c"/>
+    </linearGradient>
+    <linearGradient id="g4b" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff9a4d"/>
+      <stop offset="1" stop-color="#e85d04"/>
+    </linearGradient>
+  </defs>
+  <rect width="96" height="96" rx="24" fill="url(#g4)"/>
+  <circle cx="78" cy="18" r="28" fill="#ffffff" opacity="0.12"/>
+  <circle cx="14" cy="84" r="22" fill="#ffffff" opacity="0.08"/>
+  <g fill="none" stroke="#ffffff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="10" y="20" width="46" height="32" rx="6"/>
+    <path d="M25 58h16"/>
+  </g>
+  <g>
+    <rect x="34" y="38" width="52" height="40" rx="7" fill="#ffffff" opacity="0.97"/>
+    <path d="M44 50h22M44 58h14" stroke="url(#g4b)" stroke-width="3.4" stroke-linecap="round"/>
+    <path d="M44 66h9" stroke="#f9a86a" stroke-width="3.4" stroke-linecap="round"/>
+    <path d="M69 58l10 3.8-4.4 1.6-1.7 4.3z" fill="url(#g4b)" stroke="#ffffff" stroke-width="1.2" stroke-linejoin="round"/>
+  </g>
+</svg>

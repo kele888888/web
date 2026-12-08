@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f4f7fd" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0a0f19" media="(prefers-color-scheme: dark)">
+<title>可乐的软件库 · 简洁实用的软件分享</title>
+<meta name="description" content="简洁、实用、易用、无广告。这里收录了几款自研小工具，覆盖安卓玩机、投屏与 Windows 维护等场景；点击卡片即可查看详情与更新日志。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="可乐的软件库 · 简洁实用的软件分享">
+<meta property="og:description" content="简洁、实用、易用、无广告。这里收录了几款自研小工具，覆盖安卓玩机、投屏与 Windows 维护等场景；点击卡片即可查看详情与更新日志。">
+<meta property="og:image" content="assets/img/logo.svg">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+<link rel="stylesheet" href="assets/css/style.css">
+<script>
+  (function () {
+    var el = document.documentElement;
+    el.classList.add("js");
+    try {
+      var forced = new URLSearchParams(location.search).get("theme");
+      if (forced === "dark" || forced === "light") {
+        el.setAttribute("data-theme", forced);
+        return;
+      }
+      var saved = localStorage.getItem("lsdy-theme");
+      var dark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+      el.setAttribute("data-theme", saved || (dark ? "dark" : "light"));
+    } catch (err) {
+      el.setAttribute("data-theme", "light");
+    }
+  })();
+</script>
+
+</head>
+<body id="top" class="page-home">
+<a class="skip-link" href="#main">跳到主要内容</a>
+<div class="bg-decor" aria-hidden="true">
+  <span class="blob blob-1"></span>
+  <span class="blob blob-2"></span>
+  <span class="blob blob-3"></span>
+</div>
+<button class="icon-btn theme-fab" type="button" data-theme-toggle aria-pressed="false" aria-label="切换到深色模式" title="切换到深色模式">
+  <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.2 5.2l1.4 1.4M17.4 17.4l1.4 1.4M18.8 5.2l-1.4 1.4M6.6 17.4l-1.4 1.4"/></svg>
+  <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.6A8.6 8.6 0 1 1 9.4 3.5a7 7 0 0 0 11.1 11.1Z"/></svg>
+</button>
+<button class="icon-btn bookmark-fab" type="button" data-bookmark aria-label="收藏本站" title="收藏本站">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3.6 2.5 5.1 5.6.8-4.1 4 .9 5.6-4.9-2.6-4.9 2.6.9-5.6-4.1-4 5.6-.8Z"/></svg>
+</button>
+<main id="main">
+  <header class="home-hero container">
+    <img class="brand-mark" src="assets/img/logo.svg" alt="可乐的软件库标识" width="54" height="54">
+    <p class="eyebrow">自研小工具 · 持续更新</p>
+    <h1 class="home-title">可乐的软件库</h1>
+    <p class="hero-lead">简洁、实用、易用、无广告。这里收录了几款自研小工具，覆盖安卓玩机、投屏与 Windows 维护等场景；点击卡片即可查看详情与更新日志。</p>
+    <div class="hero-meta">
+      <span>3 款作品</span><span class="dot"></span>
+      <span>Windows / Android</span><span class="dot"></span>
+      <span>免费使用 · 无广告</span>
+    </div>
+  </header>
+  <section class="apps container" aria-labelledby="apps-title">
+    <h2 class="sr-only" id="apps-title">全部软件</h2>
+    <div class="app-grid">
+<article class="app-card reveal" style="--accent:#0ea5a0;--accent-soft:rgba(14, 165, 160, 0.12);--accent-ring:#0ea5a059">
+  <div class="app-card-top">
+    <img class="app-icon" src="assets/img/icon-aztp.svg" alt="安卓投屏图标" width="62" height="62" loading="lazy">
+    <span class="chip">v16.0.1</span>
+  </div>
+  <h3><a href="apps/aztp.html">安卓投屏</a></h3>
+  <p class="app-summary">把安卓屏幕搬进电脑，有线无线都能投。</p>
+  <div class="app-card-foot">
+    <span class="text-link">查看详情 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+    <span class="platform">Win7 / Win10 / Win11</span>
+  </div>
+</article>
+<article class="app-card reveal" style="--accent:#16a34a;--accent-soft:rgba(22, 163, 74, 0.12);--accent-ring:#16a34a59">
+  <div class="app-card-top">
+    <img class="app-icon" src="assets/img/icon-azqd.svg" alt="一键安装安卓驱动图标" width="62" height="62" loading="lazy">
+    <span class="chip">v1.3.0</span>
+  </div>
+  <h3><a href="apps/azqd.html">一键安装安卓驱动</a></h3>
+  <p class="app-summary">ADB、Fastboot 驱动一次装好，插线即识别。</p>
+  <div class="app-card-foot">
+    <span class="text-link">查看详情 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+    <span class="platform">Win7 / Win10 / Win11</span>
+  </div>
+</article>
+<article class="app-card reveal" style="--accent:#e8447a;--accent-soft:rgba(232, 68, 122, 0.12);--accent-ring:#e8447a59">
+  <div class="app-card-top">
+    <img class="app-icon" src="assets/img/icon-ewmscq.svg" alt="二维码生成器图标" width="62" height="62" loading="lazy">
+    <span class="chip">v2.0.0</span>
+  </div>
+  <h3><a href="apps/ewmscq.html">二维码生成器</a></h3>
+  <p class="app-summary">生成带 Logo 的二维码，也能识别本地二维码。</p>
+  <div class="app-card-foot">
+    <span class="text-link">查看详情 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg></span>
+    <span class="platform">Win7 / Win10 / Win11</span>
+  </div>
+</article>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner has-contact">
+    <div class="footer-brand">
+      <div class="footer-brand-head">
+        <img src="assets/img/logo.svg" alt="" width="38" height="38" loading="lazy">
+        <div>
+          <strong>可乐的软件库</strong>
+          <p>把常用的折腾工具，做得再顺手一点。</p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-contact" id="contact">
+        <p class="footer-contact-title">联系作者</p>
+        <div class="footer-contact-list">
+          <div class="footer-contact-item has-qr">
+            <span class="fc-label">微信</span>
+            <span class="fc-value">95526002</span>
+            <button class="fc-copy" type="button" data-copy="95526002">复制</button>
+            <span class="contact-qr-pop" aria-hidden="true">
+          <img src="assets/img/qr-wechat-friend.png" alt="微信好友码" loading="lazy">
+          <span class="contact-qr-tip">扫一扫添加</span>
+        </span>
+          </div>
+          <div class="footer-contact-item has-qr">
+            <span class="fc-label">QQ</span>
+            <span class="fc-value">95526002</span>
+            <button class="fc-copy" type="button" data-copy="95526002">复制</button>
+            <span class="contact-qr-pop" aria-hidden="true">
+          <img src="assets/img/qr-qq-friend.png" alt="QQ好友码" loading="lazy">
+          <span class="contact-qr-tip">扫一扫添加</span>
+        </span>
+          </div>
+          <div class="footer-contact-item">
+            <span class="fc-label">QQ群</span>
+            <span class="fc-value">1057095972</span>
+            <button class="fc-copy" type="button" data-copy="1057095972">复制</button>
+          </div>
+          <div class="footer-contact-item">
+            <span class="fc-label">邮箱</span>
+            <span class="fc-value">95526002@qq.com</span>
+            <button class="fc-copy" type="button" data-copy="95526002@qq.com">复制</button>
+          </div>
+        </div>
+      </div>
+    <nav class="footer-links" aria-label="页脚导航">
+      <a href="index.html">全部软件</a>
+      <a href="#top">回到顶部</a>
+    </nav>
+    <p class="footer-legal">
+      © 2026 可乐工作室 · <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">粤ICP备XXXXXXXX号-1</a>
+      <span class="footer-demo"></span>
+    </p>
+  </div>
+</footer>
+<div class="toast" role="status" aria-live="polite" data-toast></div>
+<button class="icon-btn backtop" type="button" data-backtop aria-label="回到顶部" title="回到顶部"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
